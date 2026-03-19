@@ -1,0 +1,33 @@
+{
+  "productName": "Wizards Snacks — Centre de Contrôle",
+  "version": "1.0.0",
+  "identifier": "com.wizardssnacks.kiosk",
+  "build": {
+    "frontendDist": "../dist",
+    "devUrl": "http://localhost:5173"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Wizards Snacks ERP",
+        "width": 1920,
+        "height": 1080,
+        "fullscreen": true,
+        "alwaysOnTop": true,
+        "decorations": false,
+        "resizable": false,
+        "closable": false,
+        "minimizable": false,
+        "maximizable": false
+      }
+    ],
+    "security": {
+      "csp": "default-src self"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["msi", "nsis"],
+    "icon": ["icons/wizard-32.ico", "icons/wizard-128.png"]
+  }
+}
